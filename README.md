@@ -13,3 +13,11 @@ The age model in `lib/age.rb` has no terminal dependencies. The executable in `b
 ## Verification
 
 Run `ruby test/age_test.rb` to exercise the model in isolation.
+
+<!-- fluxo -->
+## Exemplo de execução
+
+Informe a data de nascimento no formato ano-mês-dia. O programa calcula a idade na data da execução e rejeita datas inválidas ou futuras.
+
+![Cálculo da idade a partir de uma data de exemplo](docs/fluxo/1.png)
+<!-- /fluxo -->
